@@ -1,0 +1,7 @@
+paho-mqtt==1.6.1
+numpy
+scipy
+scikit-learn
+shap
+psutil
+requests
